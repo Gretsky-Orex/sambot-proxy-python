@@ -3,7 +3,7 @@ import requests
 
 app = FastAPI()
 
-GAS_URL = "https://script.google.com/macros/s/AKfycbw7dckhcdz7gAdqeTGmqALtPHYhFW0OlusPoZ_74liVGrHYkRGyzdForDpD2ijWbg5xBg/usercontent"
+GAS_URL = "https://script.google.com/macros/s/AKfycbw7dckhcdz7gAdqeTGmqALtPHYhFWo0IusPoZ_74IiVGrHYkRGyzdf0rDpD2ijWbg5xBg/exec"
 
 @app.get("/price")
 def get_price(brand: str = Query(...), model: str = Query(...)):
